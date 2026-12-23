@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Calculator By JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div id="body">
+        <div id="calculator">
+            <div id="display">
+                <input type="text" id="displayScreen" readonly>
+            </div>
+            <div id="keys">
+                <div class="row1">
+                    <button class="clear" onclick="clearDisplay()">C</button>
+                    <button class="operator" onclick="push('%')">%</button>
+                    <button class="delete" onclick="deleteLast()">⌫</button>
+                    <button class="operator" onclick="push('/')">÷</button>
+                </div>
+                <div class="row2">
+                    <button class="number" onclick="push('7')">7</button>
+                    <button class="number" onclick="push('8')">8</button>
+                    <button class="number" onclick="push('9')">9</button>
+                    <button class="operator" onclick="push('*')">×</button>
+                </div>
+                <div class="row3">
+                    <button class="number" onclick="push('4')">4</button>
+                    <button class="number" onclick="push('5')">5</button>
+                    <button class="number" onclick="push('6')">6</button>
+                    <button class="operator" onclick="push('-')">-</button>
+                </div>
+                <div class="row4">
+                    <button class="number" onclick="push('1')">1</button>
+                    <button class="number" onclick="push('2')">2</button>
+                    <button class="number" onclick="push('3')">3</button>
+                    <button class="operator" onclick="push('+')">+</button>
+                </div>
+                <div class="row5">
+                    <button class="number" onclick="push('0')">0</button>
+                    <button class="number" onclick="push('00')">00</button>
+                    <button class="dot" onclick="push('.')">.</button>
+                    <button class="equals" onclick="calculate()">=</button>
+                </div>
+            </div>
+        </div>
+    <script src="script.js" > </script>
+</body>
+</html>

@@ -72,12 +72,32 @@
         }
         @media screen and (max-width: 600px) {
     #calculator {
+        width: 100%;
         max-width: 100%;
         height: 85vh;
         height: 85dvh;
     }
 
+    #display,
+    #keys {
+        width: 100%;
+    }
+
+    #displayScreen {
+        width: 90%;
+    }
+
     #keys button {
         font-size: 28px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    #displayScreen {
+        font-size: 48px;
+    }
+
+    #keys button {
+        font-size: 22px;
     }
 }
